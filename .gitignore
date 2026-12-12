@@ -1,0 +1,9 @@
+# Local environments and IDE files
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Oversized/experimental model artifact
+models/random_forest_tuned.pkl
